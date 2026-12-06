@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,6 +18,47 @@ body {
     color: #222;
     background: #f4f6f9;
     line-height: 1.6;
+}
+
+/* MERCHANDISE BANNER */
+.merch-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin: 0 auto 22px;
+    padding: 10px;
+    background: #c90000;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    animation: banner-flash 1.5s infinite alternate;
+}
+
+.merch-banner img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: white;
+    border-radius: 6px;
+}
+
+.merch-banner span {
+    font-size: clamp(15px, 3.5vw, 21px);
+    font-weight: bold;
+    text-align: center;
+}
+
+@keyframes banner-flash {
+    from { background-color: #c90000; }
+    to { background-color: #850000; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .merch-banner {
+        animation: none;
+    }
 }
 
 .container {
@@ -183,114 +225,122 @@ footer {
 }
 
 .support-box {
-  position: relative;
-  max-width: 620px;
-  margin: 35px auto;
-  padding: 38px 25px;
-  overflow: hidden;
-  background: linear-gradient(145deg, #ffffff, #f5f7fb);
-  border: 1px solid #d9dee8;
-  border-radius: 18px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    position: relative;
+    max-width: 620px;
+    margin: 35px auto;
+    padding: 38px 25px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #ffffff, #f5f7fb);
+    border: 1px solid #d9dee8;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
 }
 
 .support-watermark {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) rotate(-25deg);
-  font-size: 72px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: rgba(30, 55, 90, 0.035);
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-25deg);
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: rgba(30,55,90,0.035);
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
 }
 
 .support-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
+    position: relative;
+    z-index: 2;
+    text-align: center;
 }
 
 .support-icon {
-  width: 52px;
-  height: 52px;
-  margin: 0 auto 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: #eef2f8;
-  color: #29496b;
-  font-size: 25px;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eef2f8;
+    color: #29496b;
+    font-size: 25px;
 }
 
 .support-box h2 {
-  margin: 8px 0 10px;
-  color: #203a59;
-  font-size: 27px;
-  font-weight: 700;
+    margin: 8px 0 10px;
+    color: #203a59;
+    font-size: 27px;
+    font-weight: 700;
 }
 
 .support-box p {
-  max-width: 480px;
-  margin: 0 auto 22px;
-  color: #596575;
-  font-size: 16px;
-  line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto 22px;
+    color: #596575;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
 .support-button {
-  display: inline-block;
-  padding: 14px 30px;
-  background: #29496b;
-  color: white;
-  border-radius: 10px;
-  text-decoration: none;
-  font-size: 17px;
-  font-weight: 700;
-  box-shadow: 0 5px 14px rgba(41, 73, 107, 0.22);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    display: inline-block;
+    padding: 14px 30px;
+    background: #29496b;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    box-shadow: 0 5px 14px rgba(41,73,107,0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .support-button:hover {
-  background: #1f3b58;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 18px rgba(41, 73, 107, 0.28);
+    background: #1f3b58;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(41,73,107,0.28);
 }
 
 .support-note {
-  margin-top: 17px !important;
-  margin-bottom: 0 !important;
-  font-size: 13px !important;
-  color: #7a8491 !important;
+    margin-top: 17px !important;
+    margin-bottom: 0 !important;
+    font-size: 13px !important;
+    color: #7a8491 !important;
 }
 
 @media (max-width: 600px) {
-  .support-box {
-    margin: 25px 12px;
-    padding: 32px 18px;
-  }
+    .support-box {
+        margin: 25px 12px;
+        padding: 32px 18px;
+    }
 
-  .support-box h2 {
-    font-size: 24px;
-  }
+    .support-box h2 {
+        font-size: 24px;
+    }
 
-  .support-watermark {
-    font-size: 48px;
-  }
+    .support-watermark {
+        font-size: 48px;
+    }
 
-  .support-button {
-    width: 85%;
-    max-width: 300px;
-  }
+    .support-button {
+        width: 85%;
+        max-width: 300px;
+    }
 }
 </style>
 </head>
 
 <body>
+
+<!-- FIRMSEARCH MERCH BANNER -->
+<a href="hoodie.html" class="merch-banner">
+    <img
+        src="Screenshot_20261108_103440_Google.jpg"
+        alt="FirmSearch hoodie">
+    <span>Show your support. "Wear the search!"</span>
+</a>
 
 <div class="container">
 
@@ -307,9 +357,8 @@ alt="FirmSearch.org Logo">
 Real research. Real replies. Real people.
 </div>
 
-
-
 </header>
+
 <div id="research-request" class="card">
 
 <h2>Submit a Research Request</h2>
@@ -320,73 +369,59 @@ something down? Tell us what you're looking for and we'll do
 our best to help.
 </p>
 
-
 <form id="researchForm" action="https://formspree.io/f/xppaqkwq" method="post">
 
-    <label for="name">Your Name</label>
+<label for="name">Your Name</label>
 
-    <input
-        type="text"
-        id="name"
-        name="Name"
-        placeholder="Your name"
-        required>
+<input type="text" id="name" name="Name"
+placeholder="Your name" required>
 
-    <label for="email">Your Email</label>
+<label for="email">Your Email</label>
 
-    <input
-        type="email"
-        id="email"
-        name="Email"
-        placeholder="you@example.com"
-        required>
+<input type="email" id="email" name="Email"
+placeholder="you@example.com" required>
 
-    <label for="request">What are you looking for?</label>
+<label for="request">What are you looking for?</label>
 
-    <textarea
-        id="request"
-        name="Research Request"
-        placeholder="Describe what you would like us to research..."
-        required></textarea>
+<textarea id="request" name="Research Request"
+placeholder="Describe what you would like us to research..."
+required></textarea>
 
-    <div class="small">
-        Please provide as much useful information as possible.
-    </div>
+<div class="small">
+Please provide as much useful information as possible.
+</div>
 
-    <div class="accept">
+<div class="accept">
 
-        <input
-            type="checkbox"
-            id="agree"
-            required>
+<input type="checkbox" id="agree" required>
 
-        <label for="agree">
-            I understand that FirmSearch.org accepts lawful research requests
-            and reserves the right to decline any submission.
-            Please review our
-            <a href="research-standards.html">Research Standards</a>.
-        </label>
+<label for="agree">
+I understand that FirmSearch.org accepts lawful research requests
+and reserves the right to decline any submission.
+Please review our
+<a href="research-standards.html">Research Standards</a>.
+</label>
 
-    </div>
+</div>
 
-    <button type="submit">
-        Submit Research Request
-    </button>
+<button type="submit">
+Submit Research Request
+</button>
 
 </form>
 
 <div id="confirmation" style="display:none;">
 
-    <h2>Request Received!</h2>
+<h2>Request Received!</h2>
 
-    <p>
-        Thanks for your research request. We've received it and will
-        take a look.
-    </p>
+<p>
+Thanks for your research request. We've received it and will
+take a look.
+</p>
 
-    <p>
-        We appreciate your patience while we research your request.
-    </p>
+<p>
+We appreciate your patience while we research your request.
+</p>
 
 </div>
 
@@ -440,14 +475,9 @@ document.getElementById("researchForm").addEventListener("submit", async functio
     }
 
 });
-    </script>
+</script>
 
 </div>
-
-
-
-
-
 
 <div class="card">
 
@@ -468,35 +498,38 @@ Need it sooner? Expedited turnaround options may be available for a fee.
 </p>
 
 </div>
-<!-- SUPPORT / LEAVE A TIP -->
+
+<!-- SUPPORT SECTION -->
 <section class="support-box">
-  <div class="support-watermark">FirmSearch.org</div>
 
-  <div class="support-content">
-    <div class="support-icon">♥</div>
+<div class="support-watermark">FirmSearch.org</div>
 
-    <h2>Support FirmSearch.org</h2>
+<div class="support-content">
 
-    <p>
-      If FirmSearch.org has helped you, consider leaving a small tip
-      to help keep the service available and improving.
-    </p>
+<div class="support-icon">♥</div>
 
-    <a
-      href="https://buy.stripe.com/fZueVd38p9mybGX4XfdEs01"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="support-button"
-    >
-      Leave a Tip
-    </a>
+<h2>Support FirmSearch.org</h2>
 
-    <p class="support-note">
-      Tips are completely optional. Thank you for supporting FirmSearch.org.
-    </p>
-  </div>
+<p>
+If FirmSearch.org has helped you, consider leaving a small tip
+to help keep the service available and improving.
+</p>
+
+<a
+href="https://buy.stripe.com/fZueVd38p9mybGX4XfdEs01"
+target="_blank"
+rel="noopener noreferrer"
+class="support-button">
+Leave a Tip
+</a>
+
+<p class="support-note">
+Tips are completely optional. Thank you for supporting FirmSearch.org.
+</p>
+
+</div>
 </section>
-    
+
 <div class="about">
 
 <h2>About FirmSearch</h2>
@@ -514,7 +547,6 @@ what you're looking for and point you toward useful information.
 
 </div>
 
-
 <div class="contact">
 
 Questions?
@@ -525,14 +557,11 @@ Contact FirmSearch
 
 </div>
 
-
 <footer>
 © 2026 FirmSearch.org — Human-Powered Research & Information Discovery
 </footer>
 
-
 </div>
-
 
 <footer style="text-align:center; margin-top:30px; padding:20px; font-size:14px;">
 
@@ -547,7 +576,6 @@ Terms & Research Disclaimer
 </a>
 
 </footer>
-
 
 </body>
 </html>
